@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" width="600" height="460">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101A2B"/>
+      <stop offset="100%" stop-color="#080D18"/>
+    </linearGradient>
+    <linearGradient id="facc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#176BFF"/>
+      <stop offset="100%" stop-color="#35C6FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="460" fill="url(#fbg)"/>
+  <circle cx="300" cy="210" r="140" fill="#176BFF" fill-opacity="0.1"/>
+  <rect x="235" y="102" width="130" height="236" rx="22" fill="#0C1424" stroke="url(#facc)" stroke-width="2.5"/>
+  <rect x="275" y="114" width="50" height="8" rx="4" fill="#1C2C49"/>
+  <rect x="249" y="132" width="102" height="178" rx="10" fill="#121F38"/>
+  <circle cx="300" cy="324" r="6" fill="#35C6FF" fill-opacity="0.65"/>
+  <text x="300" y="384" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-size="16" font-weight="600" fill="#EAF2FF">Product Image Placeholder</text>
+  <text x="300" y="408" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" fill="#7D93B8">Replace URL in js/config.js</text>
+</svg>
